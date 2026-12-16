@@ -9,4 +9,10 @@ function login(nome, email){
 }
     
 
-//Seja bem vindo
+
+function login(nome, email){
+    return 'Bem vindo'
+}
+    
+//Sistema de login completo
+// retornando o nome do usuario quando logado
